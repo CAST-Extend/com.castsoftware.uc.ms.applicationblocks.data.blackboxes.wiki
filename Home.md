@@ -118,7 +118,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 
 At the begining of Security Analyzer log (in first 200 lines), or inside the .Net Analyzer log.   
 
-2022-04-26 18:09:28,198 [1] `INFO  Adding blackbox` C:/CARL/carl_windows_2.0.0.20220103/extensions/com.castsoftware.uc.ms.applicationblocks.data.blackboxes.1.0.0\configuration\blackboxes\MS.ApplicationBlocks.Data.blackbox.xml
+2022-04-26 18:09:28,198 [1] `INFO  Adding blackbox` C:/CARL/carl_windows_2.0.0.20220103/extensions/com.castsoftware.uc.ms.applicationblocks.data.blackboxes.1.0.0\configuration\blackboxes\MS.ApplicationBlocks.Data.blackbox.xml    
 2022-04-26 18:09:28,198 [1] `INFO  Validating MS.ApplicationBlocks.Data.1.0.0`
 
 2) Check that the search **!!!Process flaw 7 of 22: SQL injection & Second order SQL injection** has couple of entrypoints (the number of calls to SQLi target methods (executeSql, .... This is the number of flaw searches.     
