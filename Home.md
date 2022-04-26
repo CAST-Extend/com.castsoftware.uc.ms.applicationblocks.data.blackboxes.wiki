@@ -116,18 +116,10 @@ As for any analysis, the following checks must be performed in order to ensure c
 **SecurityAnalyzer.log**     
 1) Check that the custom blackbox named **`MS.ApplicationBlocks.Data.1.0.0`** (version will vary) has been loaded correctly as follow:              
 
-At the begining of Security Analyzer log, or inside the .Net Anlayzer log.   
+At the begining of Security Analyzer log (in first 200 lines), or inside the .Net Analyzer log.   
 
-2019-09-02 19:24:30,179 [1] INFO  Adding blackbox C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.uc.ms.applicationblocks.data.blackboxes.1.0.0\configuration\blackboxes\MS.ApplicationBlocks.Data.blackbox.xml    
-2019-09-02 19:24:30,180 [1] INFO  Validating MS.ApplicationBlocksData.1.0.0    
-2019-09-02 19:24:30,215 [1] WARN  A method overrides that existing method: [cast#lib]Database.write([cast#lib]!!0)    
-2019-09-02 19:24:30,216 [1] WARN  A method overrides that existing method: [cast#lib]Database.write([cast#lib]!!0)    
-2019-09-02 19:24:30,216 [1] WARN  A method overrides that existing method: [cast#lib]Database.write([cast#lib]!!0)    
-2019-09-02 19:24:30,216 [1] WARN  A method overrides that existing method: [cast#lib]Database.write([cast#lib]!!0)    
-2019-09-02 19:24:30,216 [1] WARN  A method overrides that existing method: [cast#lib]Database.write([cast#lib]!!0)    
-2019-09-02 19:24:30,216 [1] WARN  A method overrides that existing method: [cast#lib]Database.write([cast#lib]!!0)    
-2019-09-02 19:24:30,216 [1] WARN  A method overrides that existing method: [cast#lib]Database.write([cast#lib]!!0)      
-
+2022-04-26 18:09:28,198 [1] `INFO  Adding blackbox` C:/CARL/carl_windows_2.0.0.20220103/extensions/com.castsoftware.uc.ms.applicationblocks.data.blackboxes.1.0.0\configuration\blackboxes\MS.ApplicationBlocks.Data.blackbox.xml
+2022-04-26 18:09:28,198 [1] `INFO  Validating MS.ApplicationBlocks.Data.1.0.0`
 
 2) Check that the search **!!!Process flaw 7 of 22: SQL injection & Second order SQL injection** has couple of entrypoints (the number of calls to SQLi target methods (executeSql, .... This is the number of flaw searches.     
 **`Tested= 0 entrypoints, Found= 0 flaws`**     would be the sign that either the application does not use MS ApplicationBlocks Data library directly, or that the blackbox did not apply correctly.    
