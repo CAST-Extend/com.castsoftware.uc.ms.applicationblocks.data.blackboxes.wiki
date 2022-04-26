@@ -168,4 +168,4 @@ none
 
 ## Version 1.0.0 Release Notes
 * Initial publication
-* Defines 8 target methods for SQL injection
+* Defines 10 target methods for SQL injection and accurate C/S links    (out of a total of 67 methods)   
