@@ -27,7 +27,7 @@ This must be used even when the User Input Security Data Flow Analyzer is not en
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your .NET application uses MS Enterprise Library to write to log files and/or to access the database.    
+When your .NET application uses MS ApplicationBlocks Data to access the database.    
 
 How can one notice such a configuration is required ?   
 
