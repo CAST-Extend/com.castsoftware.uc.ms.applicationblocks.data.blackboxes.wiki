@@ -54,9 +54,9 @@ So when you read such Information message in log, you know there is a great chan
 
 3) Just searching in *.cs source code for `SqlHelper.Execute` pattern for instance:   
 Search "SqlHelper.Execute" (192 hits in 30 files of 2028 searched)   
-	Line 35:              return SqlHelper.ExecuteDataset(sConexao, CommandType.Text, query).Tables[0];    
-        Line 778:             return ms.SqlHelper.ExecuteReader(Conexao, CommandType.Text, query.ToString());    
-        Line 90: 	      int rowsAffected = SqlHelper.ExecuteNonQuery(Con.ConnectionString, CommandType.Text, strSQL);    
+	Line 35:              return `SqlHelper.ExecuteDataset`(sConexao, CommandType.Text, query).Tables[0];    
+        Line 778:             return ms.`SqlHelper.ExecuteReader`(Conexao, CommandType.Text, query.ToString());    
+        Line 90: 	      int rowsAffected = `SqlHelper.ExecuteNonQuery`(Con.ConnectionString, CommandType.Text, strSQL);    
 
 
 List of supported libraries and classes (partial support) for the last release :    
