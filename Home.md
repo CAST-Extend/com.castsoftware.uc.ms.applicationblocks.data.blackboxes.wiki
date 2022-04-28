@@ -158,9 +158,7 @@ none
 
 - methods other than SQL access should be defined as collection, in order to favor DF engine not to stop on undefined methods (DF inside .NET Analyzer does not use on-the-fly algorithm not pass-through mode).    
 
--  define same SQL targets also for [cast#lib]Database.read, to enable correctly a series of QRs like "Avoid second order SQL injection". (QR new in AIP 8.2.15) 
-
-- TODO : since AIPCORE-1585 (8.3.20 & 1.2.4), the target should be named **Database.link** for C/S links. 
+-  define same SQL targets also for [cast#lib]Database.read, to enable correctly a series of QRs like "Avoid second order SQL injection". (QR new in AIP 8.3.15) 
         
 
 
@@ -169,3 +167,6 @@ none
 ## Version 1.0.0 Release Notes
 * Initial publication
 * Defines 10 target methods for SQL injection and accurate C/S links    (out of a total of 67 methods)   
+
+## Version 1.1.0 Release Notes
+* TOBE   : add 2 methods, found in another application....    
