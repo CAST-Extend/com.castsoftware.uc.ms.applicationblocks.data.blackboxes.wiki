@@ -27,7 +27,15 @@ This must be used even when the User Input Security Data Flow Analyzer is not en
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your .NET application uses MS ApplicationBlocks Data to access the database.    
+When your .NET application uses MS ApplicationBlocks Data to access the database.  
+The Microsoft.ApplicationBlocks.Data library is a part of the Microsoft Data Access Application Block, which is a set of reusable software components that help developers build data access logic for applications.
+
+There have been several releases of the Microsoft Data Access Application Block, each of which includes the Microsoft.ApplicationBlocks.Data library: 
+* Data Access Application Block 1.0: This was the first release of the Data Access Application Block, which was `released in 2002`.  
+* Data Access Application Block 1.1: This release was released in 2003 and included updates to the library's components.  
+* Data Access Application Block 1.2: This release was released in 2004 and included updates to the library's components.  
+* Data Access Application Block 2.0: This release was released in 2005 and included updates to the library's components.  
+* Data Access Application Block 3.0: This release was released in 2006 and included updates to the library's components.  
 
 How can one notice such a configuration is required ?   
 
